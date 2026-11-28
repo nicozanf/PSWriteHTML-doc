@@ -38,7 +38,6 @@ PSWriteHTML supports multiple chart archetypes depending on the data structure:
 |                 |                                   | percentage (e.g., SLA compliance score).                   |
 +-----------------+-----------------------------------+------------------------------------------------------------+
 
-
 Creating Your First Chart (``New-HTMLChart``, ``New-ChartDonut``)
 ==================================================================
 
@@ -177,6 +176,7 @@ Sizing and Layout
 * **-Width:** Set width explicitly in pixels (e.g., ``-Width 600``). If omitted, the chart will expand to fill its container.
 * **New-ChartLegend -LegendPosition:** Control where dataset legends appear (``top``, ``bottom``, ``left``, ``right``).
 * **New-ChartSpark:** Creates a minimalist inline chart without axes or legends, ideal for executive metric summary cards.
+
 
 .. figure:: images/chapter-05-mixed.png
 

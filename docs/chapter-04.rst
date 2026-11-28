@@ -106,6 +106,14 @@ on ``New-HTMLTable``. For example:
 
    New-HTMLTable -DataTable $Services -DefaultSortColumn 'Name' -DefaultSortOrder 'Ascending'
 
+Table Word Breaking
+-------------------
+
+.. versionadded:: 1.45.0
+
+Use ``-WordBreak`` on ``New-HTMLTable`` to apply valid CSS word-breaking rules to table content. It allows long text in the
+first column to wrap instead of forcing the table beyond the available width.
+
 
 
 Column Formatting & Customization (``New-TableContent`` and ``New-TableHeader``)

@@ -19,6 +19,12 @@ results were manually refined and carefully reviewed. Nowadays it is maintained 
 project on GitHub at https://github.com/nicozanf/PSWriteHTML-doc . The resulting web manual
 is automatically generated from the repository on https://nicozanf.github.io/PSWriteHTML-doc , along with the pdf and epub versions.
 
+It's worth noting that this manual is not an official documentation from the author of PSWriteHTML,
+but rather a community-driven effort to provide a comprehensive guide for users. The content is
+based on the author's original work, but it has been expanded and organized to enhance usability and
+accessibility.
+
+It's currently based on PSWriteHTML version 1.45.0, published on 2026-11-03.
 
 Contributions, feedback, and suggestions are always welcome! Just open an issue or submit a pull request on the
 `GitHub repository <https://github.com/nicozanf/PSWriteHTML-doc>`_. If you find this manual useful, please consider starring 

@@ -22,7 +22,7 @@ copyright = '2020, BSDv3 License'
 author = 'PSWriteHTML created by Przemysław Kłys - EvotecIt'
 
 # The full version, including alpha/beta/rc tags
-release = '1.41.1'
+release = '1.45.0'
 
 
 # -- General configuration ---------------------------------------------------

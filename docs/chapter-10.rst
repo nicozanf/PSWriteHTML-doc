@@ -75,6 +75,7 @@ Basic Email Template Structure
                EmailLayoutColumn {
    }
 
+
 .. note::
     `EmailLayoutRow <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailLayoutRow.md>`_ and
     `EmailLayoutColumn <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailLayoutColumn.md>`_ replace dashboard sections and panels

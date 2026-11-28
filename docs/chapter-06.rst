@@ -56,6 +56,17 @@ Tab Customization Options
   (e.g., ``-IconSolid 'server'``  or ``-IconBrands 'windows'``).
 * **-IconColor:** Hex or color text for the FontAwesome icon (e.g., ``-IconColor 'Red'`` or ``-IconColor '#FF0000'``).
 
+Direct Tab Navigation
+---------------------
+
+.. versionadded:: 1.45.0
+
+When a tab is selected, PSWriteHTML keeps the tab available through the page URL hash. Opening the same report with that
+hash restores the selected tab. This applies to the first tab as well, so tab state can be bookmarked or linked directly.
+
+Top navigation also adapts to narrow screens: it switches to a drawer-style menu and dropdowns remain scrollable, keeping
+links reachable in embedded reports and on smaller displays.
+
 Tab Icon Example
 ----------------
 
@@ -113,6 +124,9 @@ collapsed with the related switch ``-Collapsed``:
            New-HTMLText -Text "Detailed diagnostic logs and raw output parameters..."
        }
    }
+
+Collapsible section controls use external script handlers, so they continue to work in reports served under restrictive
+script policies and in both Online and offline HTML reports.
 
 Panel Styling & Backgrounds
 ---------------------------
