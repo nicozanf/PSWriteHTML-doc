@@ -157,6 +157,36 @@ This is the result:
 
    An infrastructure network topology map with directional paths and status icons.
 
+Additional Diagram, Tree, and Organization-Chart Helpers
+========================================================
+
+Diagram behavior is configured through helper objects for interaction and rendering.
+`New-DiagramOptionsInteraction <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsInteraction.md>`_
+controls interaction behavior,
+`New-DiagramOptionsManipulation <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsManipulation.md>`_
+configures node editing,
+`New-DiagramOptionsPhysics <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsPhysics.md>`_
+controls the physics simulation, and
+`New-DiagramOptionsLinks <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsLinks.md>`_ with
+`New-DiagramOptionsNodes <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsNodes.md>`_
+define the appearance and behavior of diagram edges and nodes.
+
+Hierarchical and Tree Views
+---------------------------
+
+`New-HTMLHierarchicalTree <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHierarchicalTree.md>`_ creates a
+D3.js hierarchical tree, while `New-HierarchicalTreeNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HierarchicalTreeNode.md>`_
+defines an individual hierarchical node.
+`New-HTMLTree <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTree.md>`_ creates a FancyTree-based view,
+with `New-HTMLTreeNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTreeNode.md>`_ for nodes and
+`New-HTMLTreeChildCounter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTreeChildCounter.md>`_ for child
+counts.
+
+For other structured visualizations,
+`New-HTMLMermeidChart <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMermeidChart.md>`_ creates a Mermaid
+chart, `New-HTMLOrgChart <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLOrgChart.md>`_ creates an
+organizational chart, and `New-OrgChartNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-OrgChartNode.md>`_
+defines an organization-chart node.
 
 Diagramming Best Practices
 ==========================
@@ -170,20 +200,3 @@ Diagramming Best Practices
 ----
 
 **Next Chapter:** :doc:`Chapter 8: Miscellaneous commandlets <chapter-08>`
-
-Miscellaneus commands for chapter 7
------------------------------------
-
-* `New-DiagramOptionsInteraction <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsInteraction.md>`_ — Creates a new diagram options interaction object with customizable options.
-* `New-DiagramOptionsLinks <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsLinks.md>`_ — Creates a new set of options for diagram edges in a diagram.
-* `New-DiagramOptionsManipulation <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsManipulation.md>`_ — Creates a new object for manipulating diagram options in a network visualization.
-* `New-DiagramOptionsNodes <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsNodes.md>`_ — Creates a custom object representing options for diagram nodes.
-* `New-DiagramOptionsPhysics <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramOptionsPhysics.md>`_ — Configures the physics settings for a network visualization.
-* `New-HTMLHierarchicalTree <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHierarchicalTree.md>`_ — Creates a hierarchical tree structure in HTML using D3.js.
-* `New-HTMLMermeidChart <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMermeidChart.md>`_ — Creates a new HTML Mermaid chart.
-* `New-HTMLOrgChart <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLOrgChart.md>`_ — Creates an HTML organizational chart based on the provided nodes and options.
-* `New-HTMLTree <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTree.md>`_ — Creates a new HTML tree using FancyTree with various customization options.
-* `New-HTMLTreeChildCounter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTreeChildCounter.md>`_ — Creates a new HTML tree child counter object with specified options.
-* `New-HTMLTreeNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTreeNode.md>`_ — Creates a new HTML tree node with specified properties.
-* `New-HierarchicalTreeNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HierarchicalTreeNode.md>`_ — Creates a new hierarchical tree node object.
-* `New-OrgChartNode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-OrgChartNode.md>`_ — Creates a new organizational chart node.

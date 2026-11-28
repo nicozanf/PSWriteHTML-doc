@@ -38,21 +38,28 @@ This is the result:
 
    Dashboard information cards displaying high-level operational metrics.
 
+Additional Calendar, Status, Summary, and QR Components
+=======================================================
 
+`New-HTMLCalendar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCalendar.md>`_ creates an interactive
+calendar, and `New-CalendarEvent <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-CalendarEvent.md>`_ adds an
+event to that calendar.
+`New-HTMLQRCode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLQRCode.md>`_ renders a QR code from the
+configured text or URL.
 
+Status and Summary Sections
+---------------------------
+
+`New-HTMLStatus <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatus.md>`_ creates a status section,
+while `New-HTMLStatusItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatusItem.md>`_ adds an
+individual status value, optional percentage, and icon.
+
+For concise dashboard summaries,
+`New-HTMLSummary <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummary.md>`_ creates the summary container,
+`New-HTMLSummaryItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItem.md>`_ adds a summary entry,
+and `New-HTMLSummaryItemData <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItemData.md>`_ provides
+the text and supporting information for that entry.
 
 ----
 
 **Next Chapter:** :doc:`Chapter 9: Custom Styling, CSS, and Themes <chapter-09>`
-
-Miscellaneus commands for chapter 8
------------------------------------
-
-* `New-CalendarEvent <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-CalendarEvent.md>`_ — Allows adding new calendar events to calendar
-* `New-HTMLCalendar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCalendar.md>`_ — Creates a new HTML calendar using FullCalendar library.
-* `New-HTMLQRCode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLQRCode.md>`_ — Creates an HTML QR code with specified parameters.
-* `New-HTMLStatus <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatus.md>`_ — Creates a new HTML status section with customizable content.
-* `New-HTMLStatusItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatusItem.md>`_ — Adds a status entry with a status value and optional percentage and icon.
-* `New-HTMLSummary <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummary.md>`_ — Creates a new HTML summary section with customizable content.
-* `New-HTMLSummaryItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItem.md>`_ — Creates a new HTML summary item with specified parameters.
-* `New-HTMLSummaryItemData <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItemData.md>`_ — Creates a new HTML summary item data with specified text and information.

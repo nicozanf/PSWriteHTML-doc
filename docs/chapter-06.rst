@@ -153,8 +153,53 @@ This is the result:
 
    A complete operational dashboard with tabs, panels, icons, and collapsible content.
 
+Additional Navigation and Interactive Components
+================================================
 
+Use `New-HTMLAccordion <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLAccordion.md>`_ to create a
+collapsible accordion and `New-AccordionItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-AccordionItem.md>`_
+to define each expandable item.
 
+For rotating content, `New-HTMLCarousel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCarousel.md>`_
+creates the carousel and `New-CarouselSlide <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-CarouselSlide.md>`_
+adds an individual slide with content and appearance settings.
+
+Navigation Components
+---------------------
+
+`New-HTMLNav <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNav.md>`_ creates a standard navigation
+menu, while `New-HTMLNavTop <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNavTop.md>`_ creates a top
+navigation bar and `New-HTMLNavFloat <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNavFloat.md>`_
+creates a floating menu.
+`New-NavTopMenu <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavTopMenu.md>`_,
+`New-NavItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavItem.md>`_, and
+`New-NavLink <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavLink.md>`_ define menu entries and nested links.
+The `New-NavFloatWidget <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavFloatWidget.md>`_ and
+`New-NavFloatWidgetItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavFloatWidgetItem.md>`_ helpers
+create additional floating navigation widgets.
+
+Tabs, Timelines, and Notifications
+----------------------------------
+
+`New-HTMLTabPanel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabPanel.md>`_ builds a tabbed panel
+and `New-HTMLTabPanelColor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabPanelColor.md>`_ customizes
+its colors.
+`New-HTMLSectionScrolling <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionScrolling.md>`_ and
+`New-HTMLSectionScrollingItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionScrollingItem.md>`_
+create vertically scrolling sections.
+
+Use `New-HTMLTimeline <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTimeline.md>`_ with
+`New-HTMLTimelineItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTimelineItem.md>`_ for chronological
+events, `New-HTMLToast <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLToast.md>`_ for notifications,
+and `New-HTMLWinBox <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWinBox.md>`_ for a customizable window.
+
+Wizard Steps
+------------
+
+`New-HTMLWizard <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizard.md>`_ creates a wizard,
+`New-HTMLWizardStep <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizardStep.md>`_ adds a step,
+and `New-HTMLWizardColor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizardColor.md>`_ customizes the
+wizard color scheme.
 
 Layout Design Rules
 ===================
@@ -165,30 +210,3 @@ Layout Design Rules
 ----
 
 **Next Chapter:** :doc:`Chapter 7: Network Diagrams, Flowcharts, and Visualizations <chapter-07>`
-
-Miscellaneus commands for chapter 6
------------------------------------
-
-* `New-AccordionItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-AccordionItem.md>`_ — Creates a new accordion item with specified header text and panel text.
-* `New-CarouselSlide <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-CarouselSlide.md>`_ — Creates a new carousel slide with specified content, background color, and height.
-* `New-HTMLAccordion <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLAccordion.md>`_ — Creates a new HTML accordion element with customizable options.
-* `New-HTMLCarousel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCarousel.md>`_ — Creates a new HTML carousel element with customizable options.
-* `New-HTMLNav <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNav.md>`_ — Creates a new HTML navigation menu with customizable options.
-* `New-HTMLNavFloat <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNavFloat.md>`_ — Creates a new HTML floating navigation menu with customizable options.
-* `New-HTMLNavTop <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLNavTop.md>`_ — Creates a top navigation bar in HTML format with customizable options.
-* `New-HTMLSectionScrolling <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionScrolling.md>`_ — Creates a new HTML section with scrolling functionality.
-* `New-HTMLSectionScrollingItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionScrollingItem.md>`_ — Creates a new HTML section with scrolling functionality.
-* `New-HTMLTabPanel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabPanel.md>`_ — Flexible and easy to implement Tab Panel with a lot of features, cool animation effects, event support, easy to customize.
-* `New-HTMLTabPanelColor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabPanelColor.md>`_ — Creates a new HTML Tab Panel with customizable colors.
-* `New-HTMLTimeline <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTimeline.md>`_ — Creates a new HTML timeline with customizable content.
-* `New-HTMLTimelineItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTimelineItem.md>`_ — Creates a new HTML timeline item with specified date, heading text, content text, and color.
-* `New-HTMLToast <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLToast.md>`_ — Creates a new HTML toast notification with customizable text, icons, and colors.
-* `New-HTMLWinBox <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWinBox.md>`_ — Creates a customizable HTML window box with various options for styling and functionality.
-* `New-HTMLWizard <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizard.md>`_ — Provides a simple way to build wizard
-* `New-HTMLWizardColor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizardColor.md>`_ — Creates a new HTML Wizard Color configuration.
-* `New-HTMLWizardStep <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLWizardStep.md>`_ — Creates a new HTML wizard step with customizable options.
-* `New-NavFloatWidget <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavFloatWidget.md>`_ — Creates a new navigation float widget with customizable options for different types of widgets.
-* `New-NavFloatWidgetItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavFloatWidgetItem.md>`_ — Creates a new navigation float item with specified parameters.
-* `New-NavItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavItem.md>`_ — Creates a new navigation item with specified parameters.
-* `New-NavLink <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavLink.md>`_ — Creates a new navigation link with customizable options for nested links.
-* `New-NavTopMenu <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-NavTopMenu.md>`_ — Creates a new navigation top menu item with customizable options.

@@ -186,7 +186,52 @@ Because Offline mode creates a **single, 100% self-contained HTML file**, you ca
    Because all JavaScript engines and vector fonts are embedded into the file, an Offline report file size typically starts around **2 MB to 5 MB**.
    For high-density reporting, this trade-off guarantees total portability across secure subnets.
 
+Additional Document Building Blocks
+===================================
 
+The core layout containers can be combined with smaller structural helpers to control document sections and individual content elements.
+
+Document Sections and Containers
+--------------------------------
+
+`New-HTMLHeader <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHeader.md>`_ and
+`New-HTMLFooter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLFooter.md>`_ define content that appears in the
+document header and footer.
+`New-HTMLMain <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMain.md>`_ explicitly defines the body content
+when a header or footer is also used.
+`New-HTMLContainer <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLContainer.md>`_ creates a general HTML
+container, while `New-HTMLPage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPage.md>`_ creates a named page
+with document metadata and an output path.
+
+Text, Links, and Lists
+----------------------
+
+`New-HTMLHeading <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHeading.md>`_ creates a heading,
+`New-HTMLTextBox <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTextBox.md>`_ adds text with line breaks,
+and `New-HTMLHorizontalLine <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHorizontalLine.md>`_ inserts a
+horizontal divider.
+Use `New-HTMLAnchor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLAnchor.md>`_ for links,
+`New-HTMLList <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLList.md>`_ for a list, and
+`New-HTMLListItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLListItem.md>`_ for an individual list item.
+
+Logo, Date, and Embedded Content
+--------------------------------
+
+`New-HTMLLogo <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLLogo.md>`_ inserts a logo,
+`New-HTMLDate <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLDate.md>`_ renders a date for live age calculation
+or Moment.js-based display, and `New-HTMLFrame <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLFrame.md>`_
+embeds another HTML file into the current document.
+
+Raw HTML and Script Integration
+-------------------------------
+
+`New-HTMLTag <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTag.md>`_ creates a custom HTML tag,
+`New-HTMLCodeBlock <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCodeBlock.md>`_ renders syntax-highlighted
+code, and `New-HTMLMarkdown <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMarkdown.md>`_ converts Markdown
+content into HTML.
+`Add-HTML <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Add-HTML.md>`_ adds HTML content to an email body, while
+`Add-HTMLScript <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Add-HTMLScript.md>`_ adds JavaScript to the document.
+Use `Save-HTML <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Save-HTML.md>`_ to save generated HTML text to a file.
 
 Common Document Flow Mistakes
 =============================
@@ -203,27 +248,3 @@ Common Document Flow Mistakes
 ----
 
 **Next Chapter:** :doc:`Chapter 4: Working with DataTables and Data Grids <chapter-04>`
-
-Miscellaneus commands for chapter 3
------------------------------------
-
-* `Add-HTML <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Add-HTML.md>`_ — Adds HTML content to the email body.
-* `Add-HTMLScript <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Add-HTMLScript.md>`_ — Adds JavaScript content to the HTML body.
-* `New-HTMLAnchor <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLAnchor.md>`_ — Creates a new HTML anchor element.
-* `New-HTMLCodeBlock <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCodeBlock.md>`_ — Creates a new HTML code block with customizable settings for syntax highlighting.
-* `New-HTMLContainer <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLContainer.md>`_ — Creates a new HTML container element with customizable options.
-* `New-HTMLDate <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLDate.md>`_ — Outputs a date with a data attribute for live "time ago" calculation or custom display via Moment.js.
-* `New-HTMLFooter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLFooter.md>`_ — Building block for use within New-HTML. Provides ability to define footer.
-* `New-HTMLFrame <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLFrame.md>`_ — Allows to inline other HTML files into the current HTML file.
-* `New-HTMLHeader <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHeader.md>`_ — Building block for use within New-HTML. Provides ability to define header.
-* `New-HTMLHeading <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHeading.md>`_ — Creates a new HTML heading with customizable options.
-* `New-HTMLHorizontalLine <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLHorizontalLine.md>`_ — Creates a horizontal line in HTML.
-* `New-HTMLList <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLList.md>`_ — Creates an HTML list with customizable styling options.
-* `New-HTMLListItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLListItem.md>`_ — Creates a new HTML list item with customizable styling options.
-* `New-HTMLLogo <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLLogo.md>`_ — Creates a new HTML logo with specified parameters.
-* `New-HTMLMain <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMain.md>`_ — Defines the body HTML content. By default this is not required, but can be useful when header and footer are used to explicitly define the main content.
-* `New-HTMLMarkdown <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLMarkdown.md>`_ — Creates HTML content from Markdown text with customizable options.
-* `New-HTMLPage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPage.md>`_ — Creates a new HTML page with specified content, name, title, file path, and ID.
-* `New-HTMLTag <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTag.md>`_ — Creates a new HTML tag with specified attributes and content.
-* `New-HTMLTextBox <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTextBox.md>`_ — Adds text to HTML where each line in TextBlock is treated as next line (adds BR to each line)
-* `Save-HTML <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Save-HTML.md>`_ — Saves HTML (text) to a file. Can be used with conjucncton with New-HTML.

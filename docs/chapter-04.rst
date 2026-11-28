@@ -191,6 +191,56 @@ Numeric Range Example
           New-TableCondition -Name 'FreeSpaceGB' -ComparisonType number -Operator lt -Value 15 -BackgroundColor '#ff4d4d' -Color '#ffffff'
    }
 
+Additional Table Configuration
+==============================
+
+In addition to the main ``New-HTMLTable`` parameters, PSWriteHTML provides helper cmdlets for configuring buttons,
+column behavior, localized text, and advanced data presentation.
+
+Export and Navigation Buttons
+-----------------------------
+
+Use the table button helpers to create export and navigation controls with their own configuration:
+
+* `New-TableButtonCSV <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonCSV.md>`_ creates a button for exporting table data to CSV.
+* `New-TableButtonExcel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonExcel.md>`_ creates a button for exporting table data to Excel.
+* `New-TableButtonPDF <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPDF.md>`_ creates a PDF export button and provides additional control over its configuration.
+* `New-TableButtonPrint <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPrint.md>`_ creates a print button with optional title and display name settings.
+* `New-TableButtonCopy <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonCopy.md>`_ creates a button for copying table data.
+* `New-TableButtonColumnVisibility <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonColumnVisibility.md>`_ creates a control for showing or hiding columns.
+* `New-TableButtonPageLength <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPageLength.md>`_ creates a control for selecting the number of rows displayed per page.
+* `New-TableButtonSearchBuilder <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonSearchBuilder.md>`_ creates a configuration object for the advanced search builder.
+
+For alphabetic navigation and filtering, `New-TableAlphabetSearch <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableAlphabetSearch.md>`_
+creates a custom configuration object for the table alphabet search feature.
+
+Columns, Language, and Footers
+------------------------------
+
+`New-TableColumnOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableColumnOption.md>`_
+configures a column through the DataTables ``columnDefs`` option. It can control column visibility, searching, sorting,
+and width.
+
+Use `New-TableFooter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableFooter.md>`_ to add a static footer
+row and `New-TableLanguage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableLanguage.md>`_ to replace the
+default text shown in table controls and status messages.
+`New-HTMLTableOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTableOption.md>`_ provides
+additional configuration for ``New-HTMLTable``.
+
+Advanced Formatting and Data Presentation
+-----------------------------------------
+
+Use `New-TableConditionGroup <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableConditionGroup.md>`_
+to combine multiple conditional formatting rules under one table condition group.
+`New-TablePercentageBar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TablePercentageBar.md>`_ creates a
+percentage bar representation for a value, while
+`New-TablePercentageBarCondition <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TablePercentageBarCondition.md>`_
+defines the styling or threshold conditions applied to that bar.
+
+`New-TableReplace <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableReplace.md>`_ replaces values in a
+selected field, and `New-TableRowGrouping <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableRowGrouping.md>`_
+creates a row-grouping configuration for organizing related records together.
+
 
 Complete Example: Interactive Disk & Service Dashboard
 ======================================================
@@ -225,25 +275,3 @@ When outputting tables containing tens of thousands of rows (such as Active Dire
 ----
 
 **Next Chapter:** :doc:`Chapter 5: Visualizing Data with Charts and Graphs <chapter-05>`
-
-Miscellaneus commands for chapter 4
------------------------------------
-
-* `New-TableAlphabetSearch <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableAlphabetSearch.md>`_ — Creates a custom object for Table Alphabet Search with specified parameters.
-* `New-TableButtonCSV <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonCSV.md>`_ — Creates a new table button for exporting data to CSV with customizable options.
-* `New-TableButtonColumnVisibility <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonColumnVisibility.md>`_ — Creates a new table button for column visibility control.
-* `New-TableButtonCopy <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonCopy.md>`_ — Creates a new table button for copying data with customizable options.
-* `New-TableButtonExcel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonExcel.md>`_ — Creates a new table button for exporting data to Excel with customizable options.
-* `New-TableButtonPDF <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPDF.md>`_ — Allows more control when adding buttons to Table
-* `New-TableButtonPageLength <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPageLength.md>`_ — Creates a new table button for setting the page length in a DataTable.
-* `New-TableButtonPrint <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonPrint.md>`_ — Creates a new table button for printing with optional title and button name.
-* `New-TableButtonSearchBuilder <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableButtonSearchBuilder.md>`_ — Creates a configuration object for a table button search builder.
-* `New-TableColumnOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableColumnOption.md>`_ — Allows for certain modification of options within DataTable's columnDefs parameter. You can set visibility, searchability, sortability, and width for specific columns
-* `New-TableConditionGroup <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableConditionGroup.md>`_ — Creates a new table condition group with specified conditions and styling options.
-* `New-TableFooter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableFooter.md>`_ — Creates a static table footer row.
-* `New-TableLanguage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableLanguage.md>`_ — Provides ability to overwrite texts available in the table.
-* `New-TablePercentageBar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TablePercentageBar.md>`_ — Creates a new table percentage bar object with specified attributes.
-* `New-TablePercentageBarCondition <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TablePercentageBarCondition.md>`_ — Creates a new table percentage bar condition object with specified attributes.
-* `New-TableReplace <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableReplace.md>`_ — Replaces values in a specified field of a table.
-* `New-TableRowGrouping <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableRowGrouping.md>`_ — Creates a new table row grouping object with specified attributes.
-* `New-HTMLTableOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTableOption.md>`_ — Configures New-HTMLTable options

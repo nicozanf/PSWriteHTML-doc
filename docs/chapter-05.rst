@@ -212,6 +212,49 @@ The result is a dashboard that combines a pie chart for service status with a de
    For an interactive example that correlates chart selections with table rows using ``-DataTableID``, ``-ID``, and ``-ColumnID``,
    see :ref:`Correlating Tables and Charts with Events <correlating-tables-and-charts>` on Chapter 11.
 
+Additional Chart, Gauge, and Map Helpers
+========================================
+
+Chart configuration can be divided into data series, presentation options, and interactive behavior.
+`New-ChartArea <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartArea.md>`_,
+`New-ChartBubble <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartBubble.md>`_,
+`New-ChartHeatmap <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartHeatmap.md>`_,
+`New-ChartRadar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartRadar.md>`_,
+`New-ChartScatter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartScatter.md>`_, and
+`New-ChartTimeLine <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartTimeLine.md>`_
+add specific series types to a chart.
+
+Axes and labels are configured with
+`New-ChartAxisY <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartAxisY.md>`_ and
+`New-ChartLabel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartLabel.md>`_.
+Use `New-ChartDataLabel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartDataLabel.md>`_ for value labels,
+`New-ChartMarker <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartMarker.md>`_ for data-point markers,
+and `New-ChartToolTip <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartToolTip.md>`_ for interactive tooltip content.
+
+Chart Layout and Appearance
+---------------------------
+
+`New-ChartBarOptions <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartBarOptions.md>`_,
+`New-ChartRadialOptions <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartRadialOptions.md>`_,
+`New-ChartGrid <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartGrid.md>`_, and
+`New-ChartToolbar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartToolbar.md>`_
+configure chart-specific layout and controls.
+`New-ChartDesign <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartDesign.md>`_ adds gradients, images,
+patterns, and drop shadows to the chart design.
+
+Gauges and Maps
+---------------
+
+`New-HTMLGage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLGage.md>`_ creates an HTML gauge,
+and `New-GageSector <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-GageSector.md>`_ defines a colored value
+range within that gauge.
+
+For geographic visualizations,
+`New-MapArea <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapArea.md>`_ defines a map area,
+`New-MapPlot <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapPlot.md>`_ places a plotted point,
+and `New-MapLegendOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapLegendOption.md>`_ with
+`New-MapLegendSlice <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapLegendSlice.md>`_ configure map legends.
+
 Chart Best Practices
 ====================
 
@@ -224,29 +267,3 @@ Chart Best Practices
 ----
 
 **Next Chapter:** :doc:`Chapter 6: Organizing Content with Tabs, Sections, and Panels <chapter-06>`
-
-Miscellaneus commands for chapter 5
------------------------------------
-
-* `New-ChartArea <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartArea.md>`_ — Adds an area series to a chart.
-* `New-ChartAxisY <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartAxisY.md>`_ — Creates a new Y-axis for a chart with customizable parameters.
-* `New-ChartBarOptions <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartBarOptions.md>`_ — Creates options for a bar chart with customizable parameters.
-* `New-ChartBubble <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartBubble.md>`_ — Adds a bubble series to a chart.
-* `New-ChartDataLabel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartDataLabel.md>`_ — Configures DataLabels for Charts
-* `New-ChartDesign <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartDesign.md>`_ — Configures charts gradient, image, pattern and dropShadow options
-* `New-ChartGrid <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartGrid.md>`_ — Creates a new chart grid with customizable options.
-* `New-ChartHeatmap <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartHeatmap.md>`_ — Adds a heatmap row series to a chart.
-* `New-ChartLabel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartLabel.md>`_ — Overrides chart labels for charts that support top-level ApexCharts labels.
-* `New-ChartMarker <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartMarker.md>`_ — Creates a new chart marker with customizable options.
-* `New-ChartRadar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartRadar.md>`_ — Adds a radar series to a chart.
-* `New-ChartRadialOptions <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartRadialOptions.md>`_ — Creates customizable options for a radial chart.
-* `New-ChartScatter <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartScatter.md>`_ — Adds a scatter series to a chart.
-* `New-ChartTimeLine <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartTimeLine.md>`_ — Creates a new time series chart object.
-* `New-ChartToolTip <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartToolTip.md>`_ — Creates a new chart tooltip object with customizable options.
-* `New-ChartToolbar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-ChartToolbar.md>`_ — Creates a new chart toolbar object with customizable options.
-* `New-GageSector <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-GageSector.md>`_ — Creates a new gauge sector with specified color, minimum value, and maximum value.
-* `New-HTMLGage <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLGage.md>`_ — Creates a new HTML gauge with customizable options.
-* `New-MapArea <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapArea.md>`_ — Creates a new MapArea object with specified parameters.
-* `New-MapLegendOption <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapLegendOption.md>`_ — Creates a new map legend option with specified parameters.
-* `New-MapLegendSlice <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapLegendSlice.md>`_ — Creates a new map legend slice.
-* `New-MapPlot <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-MapPlot.md>`_ — Creates a new MapPlot object with specified latitude, longitude, and other optional parameters.

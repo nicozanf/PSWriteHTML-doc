@@ -212,7 +212,25 @@ This is the result:
 
    A dark-themed PSWriteHTML dashboard with custom colors and styles.
 
+Additional CSS and Style Helpers
+================================
 
+`ConvertTo-CascadingStyleSheets <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/ConvertTo-CascadingStyleSheets.md>`_
+converts a hashtable of CSS properties into stylesheet declarations.
+This is useful when styles are assembled dynamically in PowerShell.
+
+Component Style Objects
+-----------------------
+
+Use `New-HTMLCarouselStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCarouselStyle.md>`_,
+`New-HTMLPanelStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanelStyle.md>`_,
+`New-HTMLSectionStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionStyle.md>`_,
+`New-HTMLTabStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabStyle.md>`_, and
+`New-HTMLTableStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTableStyle.md>`_ to create style
+configuration objects for individual components.
+
+`New-HTMLSpanStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSpanStyle.md>`_ provides the same
+style-object approach for inline ``<span>`` elements.
 
 Styling Best Practices
 ======================
@@ -227,14 +245,3 @@ Styling Best Practices
 ----
 
 **Next Chapter:** :doc:`Chapter 10: Automated Reporting and Email Integration <chapter-10>`
-
-Miscellaneus commands for chapter 9
------------------------------------
-
-* `ConvertTo-CascadingStyleSheets <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/ConvertTo-CascadingStyleSheets.md>`_ — Converts a hashtable of CSS properties into Cascading Style Sheets (CSS) format.
-* `New-HTMLCarouselStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCarouselStyle.md>`_ — Configures the styling options for an HTML carousel.
-* `New-HTMLPanelStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanelStyle.md>`_ — Creates a new HTML panel style with customizable options.
-* `New-HTMLSectionStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionStyle.md>`_ — Creates a new HTML section style with customizable options.
-* `New-HTMLSpanStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSpanStyle.md>`_ — Creates an HTML ``<span>`` element with specified styling.
-* `New-HTMLTabStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabStyle.md>`_ — Creates a new HTML tab style with customizable options.
-* `New-HTMLTableStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTableStyle.md>`_ — Apply new style for HTML Table

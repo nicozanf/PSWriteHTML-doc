@@ -15,6 +15,12 @@ visually appealing dashboards.
 This chapter covers modern UI components like **InfoCards**, dynamic layout density controls, advanced JavaScript/CSS customization,
 performance tuning, and diagnostic troubleshooting.
 
+Optional HTML Features
+======================
+
+`Enable-HTMLFeature <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Enable-HTMLFeature.md>`_ enables an existing
+PSWriteHTML feature or extends the module with an additional feature integration. Use it when a report needs an optional capability
+that is not enabled by the standard document configuration.
 
 Advanced Scripting Patterns
 ===========================
@@ -220,8 +226,3 @@ Verify this checklist when diagnosing reporting pipelines:
 ----
 
 **Next Chapter:** :doc:`Chapter 13: The Evotec PowerShell Module Suite <chapter-13>`
-
-Miscellaneus commands for chapter 12
-------------------------------------
-
-* `Enable-HTMLFeature <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Enable-HTMLFeature.md>`_ — Provides a way to enable existing feature or extending PSWriteHTML
