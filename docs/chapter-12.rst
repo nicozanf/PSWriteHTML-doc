@@ -127,7 +127,7 @@ It produces the following interactive correlation:
    A chart and DataTable connected through an interactive correlation event.
 
 
-You can also use  `New-TableEvent <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableEvent.md>`_.
+You can also use `New-TableEvent <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-TableEvent.md>`_.
 It listens for a row selection in one table and filters another table.
 
 .. note::

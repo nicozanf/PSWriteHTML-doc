@@ -84,7 +84,7 @@ Cloud, Service & Vendor Integrations
 ====================================
 
 * **O365Essentials / GraphEssentials / Graphimo:** Helper modules for managing Microsoft 365, Azure AD, and Intune via Microsoft Graph API.
-* **O365Synchronizer:** Cross-tenant synchronization utility for sync-ing personal contacts, users, and guest objects.
+* **O365Synchronizer:** Cross-tenant synchronization utility for syncing personal contacts, users, and guest objects.
 * **PowerInfoblox:** Helper module for managing Infoblox IPAM and DNS appliance configurations.
 * **PSLansweeper:** Queries Lansweeper asset databases for reporting and inventory tracking.
 * **IISParser:** High-performance IIS log parsing module for traffic and diagnostic audits.

@@ -13,13 +13,13 @@ About this manual
 This manual is designed to help you quickly understand the capabilities of PSWriteHTML and how to implement it in your PowerShell scripts.
 Each chapter provides practical examples, best practices, and detailed explanations of the module's features.
 
-Nico Zanferrari (https://github.com/nicozanf) assembled it, after reading all the available documentations - mainly from the author
-Przemysław Kłys (EvotecIT) - see the last chapter for a list of sources, including video tutorials.  Surely AI made a lot of work, but most of the
-results were manually refined and carefully reviewed. Nowadays it is maintained as an open-source
-project on GitHub at https://github.com/nicozanf/PSWriteHTML-doc . The resulting web manual
-is automatically generated from the repository on https://nicozanf.github.io/PSWriteHTML-doc , along with the pdf and epub versions.
+Nico Zanferrari (https://github.com/nicozanf) assembled this manual after reviewing the available documentation, mainly from the author
+Przemysław Kłys (EvotecIT). See the last chapter for a list of sources, including video tutorials. AI assisted with much of the
+initial work, but the results were manually refined and carefully reviewed. It is now maintained as an open-source
+project on GitHub at https://github.com/nicozanf/PSWriteHTML-doc. The resulting web manual
+is automatically generated from the repository at https://nicozanf.github.io/PSWriteHTML-doc, along with PDF and EPUB versions.
 
-It's worth noting that this manual is not an official documentation from the author of PSWriteHTML,
+It is worth noting that this manual is not official documentation from the author of PSWriteHTML,
 but rather a community-driven effort to provide a comprehensive guide for users. The content is
 based on the author's original work, but it has been expanded and organized to enhance usability and
 accessibility.
@@ -99,7 +99,7 @@ Here is a minimal working example that collects services data from your computer
    Get-Service -ErrorAction SilentlyContinue | Out-HtmlView
 
 
-This is an example of the power of PSWriteHTML: with a single command you can transform some data into a beautiful html page, with
+This is an example of the power of PSWriteHTML: with a single command you can transform raw data into a beautiful HTML page, with
 pagination, sorting, advanced searching capabilities, and even export in Excel/CSV/PDF !
 
 .. figure:: images/01-HTML_simple_table.png
@@ -107,7 +107,7 @@ pagination, sorting, advanced searching capabilities, and even export in Excel/C
 
    An interactive HTML table generated with the ``Out-HtmlView`` shortcut.
 
-But this simple *Out-HtmlView* cmdlet in fact is a shortcut for the underlying *New-HTML* command, which allows you to further customize
+The simple *Out-HtmlView* cmdlet is in fact a shortcut for the underlying *New-HTML* command, which allows you to further customize
 the report (for example selecting the columns included): 
 
 .. code-block:: powershell

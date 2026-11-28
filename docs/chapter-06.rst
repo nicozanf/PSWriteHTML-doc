@@ -45,7 +45,7 @@ Component Responsibilities
 Mastering Tabs (``New-HTMLTab``)
 ================================
 
-`New-HTMLTab <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HtmlTab.md>`_  allow you to pack dozens of metrics
+`New-HTMLTab <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HtmlTab.md>`_  lets you pack dozens of metrics
 into a single standalone HTML document while keeping the viewport clutter-free.
 
 Tab Customization Options
@@ -88,15 +88,15 @@ This is the result:
 Section & Column Grid Layouts  (``New-HTMLPanel`` and ``New-HTMLSection``)
 ==========================================================================
 
-By default, every `New-HTMLPanel  <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanel.md>`_  added inside a
-`New-HTMLSection <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSection.md>`_  expands to fill the available width. When multiple
+By default, every `New-HTMLPanel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanel.md>`_ added inside a
+`New-HTMLSection <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSection.md>`_ expands to fill the available width. When multiple
 panels are placed within the same section, PSWriteHTML automatically arranges them into multi-column side-by-side card grids.
 
 Creating Multi-Column Layouts
 -----------------------------
 
-To create a 2-column or 3-column dashboard row, place multiple `New-HTMLPanel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanel.md>`_  
-blocks inside a single `New-HTMLSection <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSection.md>`_ .
+To create a 2-column or 3-column dashboard row, place multiple `New-HTMLPanel <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanel.md>`_
+blocks inside a single `New-HTMLSection <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSection.md>`_.
 
 
 .. literalinclude:: sources/chapter-06-panels.ps1
@@ -134,7 +134,7 @@ Panel Styling & Backgrounds
 You can highlight critical information by applying custom background shades or text styles directly to panels:
 
 * **-BackgroundColor:** Hex code or CSS color name for the panel background.
-* **-HeaderText on New-HTMLSection:** Adds a header above the section, which can also be made collapsible.
+* * **-HeaderText on New-HTMLSection:** Adds a header above the section, which can also be made collapsible.
   
 
 Complete Operational Dashboard Example

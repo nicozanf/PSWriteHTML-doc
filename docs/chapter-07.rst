@@ -73,7 +73,7 @@ Node Parameters & Options
 Customizing Connections (``New-DiagramLink``)
 =================================================
 
-`New-DiagramLink <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramLink.md>`_  control how relationships between nodes are
+`New-DiagramLink <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-DiagramLink.md>`_ controls how relationships between nodes are
 visualized, supporting directional arrows, line styling, color coding, and labels.
 
 Link Customization Parameters
@@ -161,7 +161,7 @@ This is the result:
 Diagramming Best Practices
 ==========================
 
-1. **Explicit Heights:** Always set a explicit ``-Height`` parameter (e.g., ``"500px"`` or ``"700px"``) on ``New-HTMLDiagram`` to prevent canvas
+1. **Explicit Heights:** Always set an explicit ``-Height`` parameter (e.g., ``"500px"`` or ``"700px"``) on ``New-HTMLDiagram`` to prevent canvas
    collapse inside panels.
 2. **Unique Node IDs:** Ensure every node has a strictly unique ``-Id`` string or integer. Duplicate IDs cause link routing failures in Vis.js.
 3. **Use Hierarchy for Trees:** When displaying parent-child structures (such as management org charts or DNS delegation trees), always

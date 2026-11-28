@@ -78,7 +78,7 @@ Configuring Document-Level Properties (``New-HTML``)
 ====================================================
 
 The `New-HTML <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTML.md>`_ cmdlet controls global document behaviors, including output file path, title, theme,
-and asset resolution. It is the only mandatory cmdlet in a PSWriteHTML script, except Out-HtmlView.
+and asset resolution. It is the only mandatory cmdlet in a PSWriteHTML script, except for Out-HtmlView.
 
 
 .. hint::
@@ -179,7 +179,7 @@ Key Architectural Takeaway
 Because Offline mode creates a **single, 100% self-contained HTML file**, you can copy, relocate, or host that single `.html` file anywhere:
 
 * You can move it to an isolated IIS server without needing to copy accompanying asset subfolders.
-* You can attach it to an email, open it off a USB drive, or view it on an isolated machine with no network connection.
+* You can attach it to an email, open it from a USB drive, or view it on an isolated machine with no network connection.
 * All table sorting, search filtering, dynamic charts, and vector icons will function completely offline.
 
 .. note::

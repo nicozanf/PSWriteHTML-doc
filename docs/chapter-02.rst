@@ -29,7 +29,7 @@ PSWriteHTML works across major PowerShell editions and operating systems:
    PowerShell 7.x is recommended for optimal performance, especially when processing large datasets or generating complex multi-tab reports with heavy DataTables integration.
 
 
-This manual was written for version 1.41.0 and later of PSWriteHTML. For older versions, refer to the archived documentation on the GitHub repository.
+This manual is based on PSWriteHTML 1.45.0. For older versions, refer to the archived documentation in the GitHub repository.
 
 Module Dependencies
 ===================

@@ -9,7 +9,7 @@ Chapter 14: Documentation and Resources
 Web pages
 =========
 
-There are lots of official WEB pages and and articles available for **PSWriteHTML** on the Evotec site, like:
+There are many official web pages and articles available for **PSWriteHTML** on the Evotec site, including:
 
 * **PSWriteHTML project page:** `Current official project portal. Installation, releases, API, examples and 
   downloads. <https://evotec.pl/projects/pswritehtml>`_
@@ -18,7 +18,7 @@ There are lots of official WEB pages and and articles available for **PSWriteHTM
 * **New-HTML API:** Main entry point for constructing an HTML document. `<https://evotec.pl/projects/pswritehtml/api/new-html>`_
 
 
-But also official articles are available there, like:
+Official articles are also available there, including:
 
 * Advanced HTML reporting using PowerShell (probably one of the best general PSWriteHTML articles).
   `<https://evotec.xyz/advanced-html-reporting-using-powershell>`_
@@ -32,7 +32,7 @@ But also official articles are available there, like:
   `<https://evotec.xyz/easy-way-to-create-diagrams-using-powershell-and-pswritehtml>`_
 
 
-Do not forget the official GitHub repository on GitHub at https://github.com/EvotecIT/PSWriteHTML, which is is arguably the single most important page.
+Do not forget the official GitHub repository at https://github.com/EvotecIT/PSWriteHTML, arguably the single most important resource.
 
 The repository currently has roughly 2,655 commits and contains:
 

@@ -11,10 +11,10 @@ Automation Overview
 
 Beyond producing interactive browser-based dashboards saved as local `.html` files, **PSWriteHTML** includes specialized functionality for
 automated email reporting. Sending rich HTML emails via PowerShell often presents challenges because major mail clients (especially desktop
-Microsoft Outlook) use restrictive rendering engines that strips external stylesheets, CSS grids, and JavaScript.
+Microsoft Outlook) use restrictive rendering engines that strip external stylesheets, CSS grids, and JavaScript.
 
 PSWriteHTML solves this by providing dedicated email layout cmdlets (``Email``, ``EmailBody``, ``EmailLayoutRow``, ``EmailLayoutColumn``)
-that automatically inline CSS styles into raw table-based HTML compatible with legacy email clients.
+that automatically inlines styles in raw table-based HTML compatible with legacy email clients.
 
 
 

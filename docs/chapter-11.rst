@@ -37,7 +37,7 @@ Windows IIS provides a robust, built-in option for hosting live PSWriteHTML dash
 
 3. **Configure Scheduled Auto-Refresh Pipeline:**
 
-   Configure your PowerShell generation script to output directly to the IIS web directory and set the document to auto-refresh in the browser
+   Configure your PowerShell generation script to output directly to the IIS web directory and set the document to refresh automatically in the browser
    using custom header tags:
 
    .. code-block:: powershell

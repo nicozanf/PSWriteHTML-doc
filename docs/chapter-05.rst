@@ -110,7 +110,7 @@ This is the result:
    A line chart displaying changes across an ordered sequence.
 
 
-Note that line chart have a built-in tooltip that displays the series name and value when hovering over a data point. You can also customize the line color, width, and style using parameters in `New-ChartLine`.
+Note that line charts have built-in tooltips that display the series name and value when hovering over a data point. You can also customize the line color, width, and style using parameters in `New-ChartLine`.
 Also, for line charts, a new menu appears in the top-right corner of the chart, allowing users to toggle series visibility, pan/zoom in/out, and export the chart as an image or PDF.
 
 

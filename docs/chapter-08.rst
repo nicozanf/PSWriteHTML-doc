@@ -10,7 +10,7 @@ Chapter 8: Miscellaneous commandlets
 Additional commandlets
 =========================
 
-In the past chapters, we explored the core functionalities of **PSWriteHTML** for creating interactive reports, dashboards, and visualizations. This
+In the preceding chapters, we explored the core functionalities of **PSWriteHTML** for creating interactive reports, dashboards, and visualizations. This
 chapter introduces additional commandlets that enhance the module's capabilities, providing more flexibility and customization options for your HTML documents.
 
 Using InfoCards with ``New-HTMLInfoCard``

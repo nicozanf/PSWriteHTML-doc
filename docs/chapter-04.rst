@@ -36,7 +36,7 @@ It produces a simple interactive table, as shown below:
    A first interactive DataTable with sorting, searching, and paging controls.
 
 
-Since PSwriteHTML works fine on Linux and macOS, you can also run a similar script on those platforms to generate the same interactive table output:
+Since PSWriteHTML works on Linux and macOS, you can also run a similar script on those platforms to generate the same interactive table output:
 
 .. literalinclude:: sources/chapter-04-first-linux-table.ps1
    :language: powershell
