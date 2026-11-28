@@ -220,3 +220,8 @@ Verify this checklist when diagnosing reporting pipelines:
 ----
 
 **Next Chapter:** :doc:`Chapter 13: The Evotec PowerShell Module Suite <chapter-13>`
+
+Miscellaneus commands for chapter 12
+------------------------------------
+
+* `Enable-HTMLFeature <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Enable-HTMLFeature.md>`_ — Provides a way to enable existing feature or extending PSWriteHTML

@@ -44,3 +44,15 @@ This is the result:
 ----
 
 **Next Chapter:** :doc:`Chapter 9: Custom Styling, CSS, and Themes <chapter-09>`
+
+Miscellaneus commands for chapter 8
+-----------------------------------
+
+* `New-CalendarEvent <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-CalendarEvent.md>`_ — Allows adding new calendar events to calendar
+* `New-HTMLCalendar <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCalendar.md>`_ — Creates a new HTML calendar using FullCalendar library.
+* `New-HTMLQRCode <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLQRCode.md>`_ — Creates an HTML QR code with specified parameters.
+* `New-HTMLStatus <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatus.md>`_ — Creates a new HTML status section with customizable content.
+* `New-HTMLStatusItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLStatusItem.md>`_ — Adds a status entry with a status value and optional percentage and icon.
+* `New-HTMLSummary <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummary.md>`_ — Creates a new HTML summary section with customizable content.
+* `New-HTMLSummaryItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItem.md>`_ — Creates a new HTML summary item with specified parameters.
+* `New-HTMLSummaryItemData <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSummaryItemData.md>`_ — Creates a new HTML summary item data with specified text and information.

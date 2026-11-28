@@ -208,3 +208,18 @@ Email Automation Best Practices
 ----
 
 **Next Chapter:** :doc:`Chapter 11: Advanced Features, Tips, and Troubleshooting <chapter-11>`
+
+Miscellaneus commands for chapter 10
+------------------------------------
+
+* `EmailAttachment <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailAttachment.md>`_ — Creates an email attachment object for header attachments.
+* `EmailBCC <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailBCC.md>`_ — Creates an email object for blind carbon copy (BCC) recipients.
+* `EmailCC <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailCC.md>`_ — Creates an email object for carbon copy (CC) recipients.
+* `EmailFrom <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailFrom.md>`_ — Creates an email object for the sender address.
+* `EmailHeader <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailHeader.md>`_ — Creates email headers based on the provided ScriptBlock.
+* `EmailListItem <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailListItem.md>`_ — Creates an HTML list item with customizable text styling.
+* `EmailOptions <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailOptions.md>`_ — Configures email options for sending notifications.
+* `EmailReplyTo <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailReplyTo.md>`_ — Defines the email address to which replies should be directed.
+* `EmailServer <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailServer.md>`_ — Defines the email server configuration for sending emails.
+* `EmailSubject <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailSubject.md>`_ — Defines the subject line for an email.
+* `EmailTo <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/EmailTo.md>`_ — Defines the email addresses to which the email should be sent.

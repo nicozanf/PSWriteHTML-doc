@@ -227,3 +227,14 @@ Styling Best Practices
 ----
 
 **Next Chapter:** :doc:`Chapter 10: Automated Reporting and Email Integration <chapter-10>`
+
+Miscellaneus commands for chapter 9
+-----------------------------------
+
+* `ConvertTo-CascadingStyleSheets <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/ConvertTo-CascadingStyleSheets.md>`_ — Converts a hashtable of CSS properties into Cascading Style Sheets (CSS) format.
+* `New-HTMLCarouselStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLCarouselStyle.md>`_ — Configures the styling options for an HTML carousel.
+* `New-HTMLPanelStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLPanelStyle.md>`_ — Creates a new HTML panel style with customizable options.
+* `New-HTMLSectionStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSectionStyle.md>`_ — Creates a new HTML section style with customizable options.
+* `New-HTMLSpanStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLSpanStyle.md>`_ — Creates an HTML ``<span>`` element with specified styling.
+* `New-HTMLTabStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTabStyle.md>`_ — Creates a new HTML tab style with customizable options.
+* `New-HTMLTableStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/New-HTMLTableStyle.md>`_ — Apply new style for HTML Table
