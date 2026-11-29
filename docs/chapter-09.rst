@@ -124,6 +124,41 @@ Use ``Add-HTMLStyle`` **inside** the script block passed to New-HTML to add CSS 
    }
 
 
+.. _chapter-09-selected-tab-example:
+
+Example: Making the Selected Tab Stand Out
+------------------------------------------
+
+We've already seen how to use ``-HeaderBackGroundColor`` and ``-HeaderTextColor`` to style section headers.
+However, the default
+``New-HTMLTab`` does not provide a built-in option for a 3D selected state. A simple and reusable
+alternative is to inject CSS with `Add-HTMLStyle <https://github.com/EvotecIT/PSWriteHTML/blob/master/Docs/Add-HTMLStyle.md>`_
+and style the active tab inside ``.tabsWrapper``:
+
+.. literalinclude:: sources/chapter-09-tabs-3d.ps1
+   :language: powershell
+
+
+.. note::
+
+   Even if the CSS is added to the report once, these selectors style every tab in the report, including tabs defined
+   later in the script. There is no need to repeat the styling for each ``New-HTMLTab``.
+
+
+The inactive tabs have a light-gray face, while the selected tab uses a stronger blue face, dark label, inset lower edge,
+rounded corners, and layered shadows to emphasize its raised appearance.
+
+.. figure:: images/chapter-06-tabs-3d.png
+   :alt: Rendered 3D Tab Example
+   :align: center
+
+   A report organized with 3D tabbed navigation.
+
+
+Compare this to the simpler tab example in Chapter 6, which uses only ``-HeaderBackGroundColor`` and ``-HeaderTextColor`` to style the selected tab.
+It's a good example of how custom CSS can be used to enhance the visual hierarchy and user experience of your reports.
+
+
 Icon Integration & Typography (``New-HTMLFontIcon``)
 =====================================================
 

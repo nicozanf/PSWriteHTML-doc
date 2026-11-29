@@ -82,8 +82,8 @@ This is the result:
 
    A report organized with tabbed navigation.
 
-
-
+We'll see later in Chapter 9 (:ref:`Example: Making the Selected Tab Stand Out <chapter-09-selected-tab-example>`) how to apply custom styles to highlight the currently selected tab with a
+custom colors and even 3D effects.
 
 Section & Column Grid Layouts  (``New-HTMLPanel`` and ``New-HTMLSection``)
 ==========================================================================
